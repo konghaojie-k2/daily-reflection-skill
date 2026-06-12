@@ -73,9 +73,11 @@ Copy-Item -Recurse . "$env:USERPROFILE\.claude\skills\daily-reflection"
 cp -r . ~/.claude/skills/daily-reflection
 ```
 
-### 项目初始化
+### 项目初始化（可选）
 
-在你的目标项目根目录执行：
+首次触发"早省"或"状态同步"时，Agent 会自动检查并创建 `.daily_reflection/` 目录结构，无需手动操作。
+
+如果你希望提前创建，可在目标项目根目录执行：
 
 ```powershell
 New-Item -ItemType Directory -Force -Path .daily_reflection
